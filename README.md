@@ -4,7 +4,7 @@
 纯HTML已失效，该版本依赖JS，并增加了一些功能  
 一个模版，多平台通杀：JD/STO/ZTO
 - 使用方式  
-**在线**:https://sf-exp.pages.dev/  
+**在线**:https://sf-exp.inso.gq
 **本地**:
   启动静态服务器，访问html
 - 按钮说明  
